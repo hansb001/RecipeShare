@@ -1,0 +1,18 @@
+{
+  "name": "recipe-share",
+  "version": "1.0.0",
+  "description": "A modern recipe sharing web application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["recipes", "sharing", "cooking"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.8",
+    "body-parser": "^1.20.2"
+  }
+}
